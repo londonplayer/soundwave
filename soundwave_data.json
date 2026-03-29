@@ -1,0 +1,27 @@
+{
+    "playlists": [
+        {
+            "name": "teste",
+            "tracks": [
+                {
+                    "path": "/Users/vitor/Music/Playlists/Michael Jackson - Smooth Criminal (Official Video) [h_D3VFfhvs4].mp3",
+                    "title": "Michael Jackson - Smooth Criminal (Official Video)",
+                    "duration": 565
+                }
+            ]
+        },
+        {
+            "name": "teste 2",
+            "tracks": [
+                {
+                    "path": "/Users/vitor/Music/Playlists/playlist 2/Michael Jackson - Beat It (Official 4K Video) [oRdxUFDoQe0].mp3",
+                    "title": "Michael Jackson - Beat It (Official 4K Video)",
+                    "duration": 298
+                }
+            ]
+        }
+    ],
+    "last_playlist_index": 1,
+    "last_track_index": 0,
+    "last_volume": 58
+}
